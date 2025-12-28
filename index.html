@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <title>Адаптивный сайт</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <!-- Bootstrap -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <!-- Icons -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css" rel="stylesheet">
+
+  <style>
+    body {
+      scroll-behavior: smooth;
+    }
+    .hero {
+      background: linear-gradient(135deg, #0d6efd, #6610f2);
+      color: white;
+      padding: 100px 0;
+    }
+    .icon-box {
+      font-size: 40px;
+      color: #0d6efd;
+    }
+  </style>
+</head>
+<body>
+
+<!-- NAV -->
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top">
+  <div class="container">
+    <a class="navbar-brand" href="#">Esen.dev</a>
+    <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#menu">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="menu">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item"><a class="nav-link" href="#home">Главная</a></li>
+        <li class="nav-item"><a class="nav-link" href="#services">Навыки</a></li>
+        <li class="nav-item"><a class="nav-link" href="#contact">Контакты</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- HERO -->
+<section id="home" class="hero text-center">
+  <div class="container">
+    <h1 class="display-4 fw-bold">Адаптивный сайт</h1>
+    <p class="lead">Красивый дизайн + адаптация под любые устройства</p>
+    <a href="#contact" class="btn btn-light btn-lg mt-3">Связаться</a>
+  </div>
+</section>
+
+<!-- SERVICES -->
+<section id="services" class="py-5">
+  <div class="container">
+    <h2 class="text-center mb-5">Что я умею</h2>
+    <div class="row g-4">
+      <div class="col-md-4 text-center">
+        <div class="icon-box mb-3"><i class="bi bi-phone"></i></div>
+        <h5>Адаптивность</h5>
+        <p>Сайт корректно работает на телефонах и планшетах</p>
+      </div>
+      <div class="col-md-4 text-center">
+        <div class="icon-box mb-3"><i class="bi bi-palette"></i></div>
+        <h5>UI / UX</h5>
+        <p>Аккуратный и современный дизайн интерфейса</p>
+      </div>
+      <div class="col-md-4 text-center">
+        <div class="icon-box mb-3"><i class="bi bi-code-slash"></i></div>
+        <h5>Чистый код</h5>
+        <p>HTML, CSS, Bootstrap без лишнего</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" class="bg-light py-5">
+  <div class="container">
+    <h2 class="text-center mb-4">Связаться со мной</h2>
+    <form class="col-md-6 mx-auto">
+      <input class="form-control mb-3" placeholder="Имя">
+      <input class="form-control mb-3" type="email" placeholder="Email">
+      <textarea class="form-control mb-3" placeholder="Сообщение"></textarea>
+      <button class="btn btn-primary w-100">Отправить</button>
+    </form>
+  </div>
+</section>
+
+<footer class="bg-dark text-white text-center py-3">
+  © 2025 Esen.dev
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
